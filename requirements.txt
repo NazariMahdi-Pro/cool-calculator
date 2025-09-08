@@ -1,0 +1,14 @@
+# 📦 Requirements for Cool Calculator
+-----------------------------------------------------------------------------------------------------------
+
+**Author:** Mahdi Nazari  
+**Email:** [nazarimahdi.pro@gmail.com](mailto:nazarimahdi.pro@gmail.com)  
+
+This file lists all the dependencies required to run the **Cool Calculator** project.  
+
+-----------------------------------------------------------------------------------------------------------
+## 🔹 Installation
+Run the following command in your terminal to install all dependencies:
+
+```bash
+pip install -r requirements.txt
