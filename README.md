@@ -84,7 +84,7 @@ Even if emojis appear as squares or question marks, the calculator functions nor
 
 **Mahdi Nazari**  
 📧 Email: nazarimahdi.pro@gmail.com  
-💼 GitHub: [mahdi-nazari](https://github.com/mahdi-nazari)
+💼 GitHub: https://github.com/NazariMahdi-Pro
 
 ---
 
@@ -100,3 +100,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - Inspired by the need for more visually appealing developer tools
 
 ---
+
